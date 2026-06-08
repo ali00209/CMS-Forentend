@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Base */
+    --background: 0 0% 100%;
+    --foreground: 240 10% 10%;
+
+    /* Card */
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+
+    /* Primary */
+    --primary: 24 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 24 100% 45%;
+
+    /* Secondary */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 240 5% 25%;
+    --secondary-hover: 24 100% 92%;
+
+    /* Muted */
+    --muted: 220 14% 94%;
+    --muted-foreground: 240 5% 45%;
+    --muted-hover: 24 100% 96%;
+
+    /* Accent */
+    --accent: 195 100% 85%; /* vibrant cyan-blue */
+    --accent-foreground: 220 60% 18%;
+    --accent-hover: 195 100% 78%;
+
+    /* Destructive */
+    --destructive: 0 80% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-hover: 0 80% 50%;
+
+    /* Borders & Input */
+    --border: 220 14% 85%;
+    --input: 220 14% 90%;
+    --ring: 24 100% 50%;
+
+    /* Status */
+    --status-pending: 45 100% 50%;
+    --status-pending-foreground: 45 100% 20%;
+    --status-pending-bg: 45 100% 96%;
+    --status-pending-border: 45 100% 86%;
+
+    --status-in-progress: 217 91% 60%;
+    --status-in-progress-foreground: 217 91% 20%;
+    --status-in-progress-bg: 217 91% 96%;
+    --status-in-progress-border: 217 91% 86%;
+
+    --status-resolved: 142 60% 42%;
+    --status-resolved-foreground: 142 60% 15%;
+    --status-resolved-bg: 142 60% 94%;
+    --status-resolved-border: 142 60% 84%;
+
+    --status-rejected: 0 80% 60%;
+    --status-rejected-foreground: 0 80% 15%;
+    --status-rejected-bg: 0 80% 96%;
+    --status-rejected-border: 0 80% 86%;
+
+    /* Charts */
+    --chart-1: 24 100% 50%;
+    --chart-2: 195 100% 60%;
+    --chart-3: 275 70% 60%;
+    --chart-4: 145 65% 50%;
+    --chart-5: 340 75% 55%;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5% 15%;
+    --sidebar-primary: 24 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 14% 94%;
+    --sidebar-accent-foreground: 240 5% 20%;
+    --sidebar-border: 220 14% 88%;
+    --sidebar-ring: 24 100% 50%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 5% 7%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 5% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 5% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 24 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 24 100% 55%;
+
+    --secondary: 240 5% 18%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-hover: 24 100% 22%;
+
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+    --muted-hover: 24 100% 20%;
+
+    --accent: 195 100% 70%;
+    --accent-foreground: 240 5% 10%;
+    --accent-hover: 195 100% 65%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-hover: 0 75% 45%;
+
+    --border: 240 5% 22%;
+    --input: 240 5% 22%;
+    --ring: 24 100% 60%;
+
+    --status-pending: 45 100% 47%;
+    --status-pending-foreground: 45 100% 90%;
+    --status-pending-bg: 45 100% 18%;
+    --status-pending-border: 45 100% 30%;
+
+    --status-in-progress: 217 91% 60%;
+    --status-in-progress-foreground: 217 91% 90%;
+    --status-in-progress-bg: 217 91% 18%;
+    --status-in-progress-border: 217 91% 30%;
+
+    --status-resolved: 142 60% 40%;
+    --status-resolved-foreground: 142 60% 90%;
+    --status-resolved-bg: 142 60% 18%;
+    --status-resolved-border: 142 60% 30%;
+
+    --status-rejected: 0 80% 60%;
+    --status-rejected-foreground: 0 80% 90%;
+    --status-rejected-bg: 0 80% 18%;
+    --status-rejected-border: 0 80% 30%;
+
+    --chart-1: 24 100% 60%;
+    --chart-2: 195 100% 65%;
+    --chart-3: 275 70% 65%;
+    --chart-4: 145 65% 50%;
+    --chart-5: 340 70% 60%;
+
+    --sidebar-background: 240 5% 12%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 24 100% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 5% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 240 5% 22%;
+    --sidebar-ring: 24 100% 60%;
+  }
+}
